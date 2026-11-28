@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [2.1.0] — 2026-11-27
+
+First release from the new `2.1.x` branch. Covers everything since 2.0.1, the last published release.
+
 ### Changed
 
 - Accessibility: the hero is a named region only when a Pattern gives it a name (an unnamed region is not a landmark); the hero text no longer slides, zooms or fades in when the visitor asks for reduced motion; without JavaScript the hero text is visible (it is hidden for the entrance effect only after the script runs).
