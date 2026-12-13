@@ -1,6 +1,6 @@
 name: 'Views Vanilla JavaScript Hero - VVJH'
 type: module
-description: 'Displays Views results as a responsive hero.'
+description: 'Displays Views results as a responsive hero. <a href="https://docs.flashwebcenter.com/vvjh">Documentation</a>, <a href="https://apex.flashwebcenter.com/projects/vvj/vvjh/demo">Live demo</a>'
 core_version_requirement: ^11.3 || ^12
 package: VVJ
 php: 8.3
